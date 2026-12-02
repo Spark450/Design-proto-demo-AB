@@ -1,4 +1,14 @@
 {
-  "previews": [],
+  "previews": [
+    {
+      "slug": "claude-add-skill-template-73d932",
+      "branch": "claude/add-skill-template-73d932",
+      "pr": "4",
+      "title": "Add an ascii-wireframes skill for sketching layouts",
+      "commit": "ae93a5018821ccf7af2e2cbdd479995c90b95db1",
+      "created": "2026-12-02T03:11:35.426Z",
+      "updated": "2026-12-02T03:11:35.426Z"
+    }
+  ],
   "snapshots": []
 }
