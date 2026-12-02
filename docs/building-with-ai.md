@@ -66,6 +66,7 @@ them in `.agents/skills/` and edit them to suit your team.
 | `using-goa-design-system` | Starts from what you're trying to build (for example "a worker tool for case management") and picks the design system patterns and components that fit. |
 | `component-search` | Looks up components on the design system website: their options, usage guidance and accessibility guidance. |
 | `visual-design` | Sets heading and text sizes, text colour and spacing so screens look consistent. Also used when a screen "looks off" or feels cramped. |
+| `ascii-wireframes` | Sketches a layout in plain text before building it, so you can compare options and catch problems with order and grouping early. To turn sketches off for yourself, see the skill's "Opting out" section. |
 | `table-sizing` | Keeps tables that list records the same height in every screen, so rows and headings line up. |
 | `content-design` | Writes labels, messages, errors and guidance for the right reader: plain language for citizens, denser wording for workers. |
 | `requirements-docs` | Keeps a requirements doc for each area of the prototype up to date as you change it. This is what makes the prototype self-documenting. |
